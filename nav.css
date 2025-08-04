@@ -1,0 +1,42 @@
+.container{
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+}
+.cards{
+    border: 2px solid black;
+    margin: 10px;
+}
+.cards .image img{
+    width: 300px;
+    height: 300px;
+}
+.cards .title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.cards .title h2{
+    font-family: 'Courier New', Courier, monospace;
+    margin-left: 5px;
+}
+.cards .description p{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 5px;
+}
+.cards .price h3{
+    font-family: fantasy;
+    align-items: center;
+    margin: 5px;
+    font-size: 30px;
+}
+.cards .btn button{
+    padding: 7px;
+    font-size: 19px;
+    border: none;
+    outline: none;
+    background-color: bisque;
+    color: black;
+    border-radius: 10px;
+    align-items: center;
+}
